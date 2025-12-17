@@ -7,7 +7,7 @@ export default function Header (){
             <img src={logo} alt="logo" />
             </div>
             <nav>
-                <button className="cart-total">Cart (0)</button>
+                <button className="text-button">Cart (0)</button>
             </nav>
         </header>
     );
